@@ -1,0 +1,8 @@
+Categories,Models,SPY_CR,SPY_ARR,SPY_SR,SPY_MDD
+Market,B&H,39.52,22.06,1.13,18.76
+Rule-based,MACD,35.60,19.99,1.05,11.50
+Rule-based,KDJ&RSI,-13.03,-8.02,-0.52,25.97
+Rule-based,ZMR,-44.03,-29.35,-4.21,44.03
+Rule-based,SMA,21.29,12.25,0.65,12.60
+Ours,TradingAgents,0.00,0.00,0.00,0.00
+Improvement(%),,-100.00,-100.00,-100.00,-

@@ -1,0 +1,12 @@
+{
+    "regime": "sideways",
+    "confidence": 75.0,
+    "adjusted_weights": {
+        "technical": 0.36250000000000004,
+        "fundamental": 0.25,
+        "sentiment": 0.21250000000000002,
+        "news": 0.175
+    },
+    "date": "2025-11-05",
+    "symbol": "MSFT"
+}

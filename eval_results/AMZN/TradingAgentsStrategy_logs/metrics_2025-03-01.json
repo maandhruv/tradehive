@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-11-01T16:50:40.560347",
+    "response_time": 277.48392486572266,
+    "decision_accuracy": 0.0,
+    "consensus_score": 0,
+    "risk_assessment_score": 50,
+    "information_coverage": 36.36363636363637,
+    "confidence_level": -42.5,
+    "agent_collaboration_score": 0,
+    "data_sources_used": [
+        "openai",
+        "yahoo_finance",
+        "stockstats",
+        "google_news"
+    ]
+}

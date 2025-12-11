@@ -1,0 +1,12 @@
+{
+    "regime": "bullish",
+    "confidence": 85.0,
+    "adjusted_weights": {
+        "technical": 0.33499999999999996,
+        "fundamental": 0.2925,
+        "sentiment": 0.20750000000000002,
+        "news": 0.16499999999999998
+    },
+    "date": "2025-11-04",
+    "symbol": "NVDA"
+}
